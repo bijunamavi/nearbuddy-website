@@ -1,0 +1,370 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-19T09:12:18Z",
+  "title": "Design System: NearBuddy public website",
+  "extensions": {
+    "colorMeta": {
+      "iris": {
+        "role": "primary",
+        "displayName": "Iris",
+        "canonical": "#4730ac",
+        "tonalRamp": [
+          "oklch(15% 0.0368 283.4)",
+          "oklch(26% 0.0768 283.4)",
+          "oklch(37% 0.1216 283.4)",
+          "oklch(49% 0.1472 283.4)",
+          "oklch(61% 0.1600 283.4)",
+          "oklch(73% 0.1152 283.4)",
+          "oklch(85% 0.0768 283.4)",
+          "oklch(95% 0.0256 283.4)"
+        ]
+      },
+      "deep-iris": {
+        "role": "primary",
+        "displayName": "Deep Iris",
+        "canonical": "#342079",
+        "tonalRamp": [
+          "oklch(15% 0.0327 286.0)",
+          "oklch(26% 0.0682 286.0)",
+          "oklch(37% 0.1079 286.0)",
+          "oklch(49% 0.1307 286.0)",
+          "oklch(61% 0.1420 286.0)",
+          "oklch(73% 0.1023 286.0)",
+          "oklch(85% 0.0682 286.0)",
+          "oklch(95% 0.0227 286.0)"
+        ]
+      },
+      "violet": {
+        "role": "primary",
+        "displayName": "Violet",
+        "canonical": "#4c359e",
+        "tonalRamp": [
+          "oklch(15% 0.0368 287.3)",
+          "oklch(26% 0.0768 287.3)",
+          "oklch(37% 0.1216 287.3)",
+          "oklch(49% 0.1472 287.3)",
+          "oklch(61% 0.1600 287.3)",
+          "oklch(73% 0.1152 287.3)",
+          "oklch(85% 0.0768 287.3)",
+          "oklch(95% 0.0256 287.3)"
+        ]
+      },
+      "deep-violet": {
+        "role": "primary",
+        "displayName": "Deep Violet",
+        "canonical": "#372773",
+        "tonalRamp": [
+          "oklch(15% 0.0286 287.5)",
+          "oklch(26% 0.0597 287.5)",
+          "oklch(37% 0.0946 287.5)",
+          "oklch(49% 0.1145 287.5)",
+          "oklch(61% 0.1245 287.5)",
+          "oklch(73% 0.0896 287.5)",
+          "oklch(85% 0.0597 287.5)",
+          "oklch(95% 0.0199 287.5)"
+        ]
+      },
+      "champagne-gold": {
+        "role": "secondary",
+        "displayName": "Champagne Gold",
+        "canonical": "#f6d08a",
+        "tonalRamp": [
+          "oklch(15% 0.0225 82.1)",
+          "oklch(26% 0.0469 82.1)",
+          "oklch(37% 0.0743 82.1)",
+          "oklch(49% 0.0900 82.1)",
+          "oklch(61% 0.0978 82.1)",
+          "oklch(73% 0.0704 82.1)",
+          "oklch(85% 0.0469 82.1)",
+          "oklch(95% 0.0156 82.1)"
+        ]
+      },
+      "warm-sand": {
+        "role": "secondary",
+        "displayName": "Warm Sand",
+        "canonical": "#f2e7da",
+        "tonalRamp": [
+          "oklch(15% 0.0049 72.1)",
+          "oklch(26% 0.0101 72.1)",
+          "oklch(37% 0.0160 72.1)",
+          "oklch(49% 0.0194 72.1)",
+          "oklch(61% 0.0211 72.1)",
+          "oklch(73% 0.0152 72.1)",
+          "oklch(85% 0.0101 72.1)",
+          "oklch(95% 0.0034 72.1)"
+        ]
+      },
+      "frost": {
+        "role": "neutral",
+        "displayName": "Frost",
+        "canonical": "#faf9ff",
+        "tonalRamp": [
+          "oklch(15% 0.0018 293.9)",
+          "oklch(26% 0.0038 293.9)",
+          "oklch(37% 0.0061 293.9)",
+          "oklch(49% 0.0073 293.9)",
+          "oklch(61% 0.0080 293.9)",
+          "oklch(73% 0.0058 293.9)",
+          "oklch(85% 0.0038 293.9)",
+          "oklch(95% 0.0013 293.9)"
+        ]
+      },
+      "ice-violet": {
+        "role": "neutral",
+        "displayName": "Ice Violet",
+        "canonical": "#efecfc",
+        "tonalRamp": [
+          "oklch(15% 0.0050 294.6)",
+          "oklch(26% 0.0104 294.6)",
+          "oklch(37% 0.0164 294.6)",
+          "oklch(49% 0.0199 294.6)",
+          "oklch(61% 0.0216 294.6)",
+          "oklch(73% 0.0155 294.6)",
+          "oklch(85% 0.0104 294.6)",
+          "oklch(95% 0.0035 294.6)"
+        ]
+      },
+      "paper": {
+        "role": "neutral",
+        "displayName": "Paper",
+        "canonical": "#ffffff",
+        "tonalRamp": [
+          "oklch(15% 0.0000 0.0)",
+          "oklch(26% 0.0000 0.0)",
+          "oklch(37% 0.0000 0.0)",
+          "oklch(49% 0.0000 0.0)",
+          "oklch(61% 0.0000 0.0)",
+          "oklch(73% 0.0000 0.0)",
+          "oklch(85% 0.0000 0.0)",
+          "oklch(95% 0.0000 0.0)"
+        ]
+      },
+      "aubergine": {
+        "role": "neutral",
+        "displayName": "Aubergine",
+        "canonical": "#1e1733",
+        "tonalRamp": [
+          "oklch(15% 0.0122 293.3)",
+          "oklch(26% 0.0255 293.3)",
+          "oklch(37% 0.0404 293.3)",
+          "oklch(49% 0.0489 293.3)",
+          "oklch(61% 0.0531 293.3)",
+          "oklch(73% 0.0383 293.3)",
+          "oklch(85% 0.0255 293.3)",
+          "oklch(95% 0.0085 293.3)"
+        ]
+      },
+      "soft-aubergine": {
+        "role": "neutral",
+        "displayName": "Soft Aubergine",
+        "canonical": "#514863",
+        "tonalRamp": [
+          "oklch(15% 0.0105 299.7)",
+          "oklch(26% 0.0218 299.7)",
+          "oklch(37% 0.0346 299.7)",
+          "oklch(49% 0.0418 299.7)",
+          "oklch(61% 0.0455 299.7)",
+          "oklch(73% 0.0327 299.7)",
+          "oklch(85% 0.0218 299.7)",
+          "oklch(95% 0.0073 299.7)"
+        ]
+      },
+      "lavender-line": {
+        "role": "neutral",
+        "displayName": "Lavender Line",
+        "canonical": "#e0dbef",
+        "tonalRamp": [
+          "oklch(15% 0.0063 297.3)",
+          "oklch(26% 0.0132 297.3)",
+          "oklch(37% 0.0209 297.3)",
+          "oklch(49% 0.0253 297.3)",
+          "oklch(61% 0.0276 297.3)",
+          "oklch(73% 0.0198 297.3)",
+          "oklch(85% 0.0132 297.3)",
+          "oklch(95% 0.0044 297.3)"
+        ]
+      },
+      "midnight": {
+        "role": "neutral",
+        "displayName": "Midnight",
+        "canonical": "#221947",
+        "tonalRamp": [
+          "oklch(15% 0.0190 288.1)",
+          "oklch(26% 0.0396 288.1)",
+          "oklch(37% 0.0627 288.1)",
+          "oklch(49% 0.0759 288.1)",
+          "oklch(61% 0.0824 288.1)",
+          "oklch(73% 0.0594 288.1)",
+          "oklch(85% 0.0396 288.1)",
+          "oklch(95% 0.0132 288.1)"
+        ]
+      },
+      "pressed-lilac": {
+        "role": "secondary",
+        "displayName": "Pressed Lilac",
+        "canonical": "#eee4ff",
+        "tonalRamp": [
+          "oklch(15% 0.0087 302.5)",
+          "oklch(26% 0.0181 302.5)",
+          "oklch(37% 0.0286 302.5)",
+          "oklch(49% 0.0346 302.5)",
+          "oklch(61% 0.0376 302.5)",
+          "oklch(73% 0.0271 302.5)",
+          "oklch(85% 0.0181 302.5)",
+          "oklch(95% 0.0060 302.5)"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "hero": {
+        "displayName": "Hero",
+        "purpose": "Main heading in the homepage stage."
+      },
+      "section": {
+        "displayName": "Section",
+        "purpose": "Journey and privacy headings."
+      },
+      "document-title": {
+        "displayName": "Document title",
+        "purpose": "Policy and support title bands."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Reading copy in the public site."
+      },
+      "navigation": {
+        "displayName": "Navigation",
+        "purpose": "Primary navigation link labels."
+      },
+      "action": {
+        "displayName": "Action",
+        "purpose": "Primary button labels."
+      },
+      "illustration-control": {
+        "displayName": "Illustration control",
+        "purpose": "Discover, Match, and Chat buttons."
+      }
+    },
+    "shadows": [
+      {
+        "name": "compact-menu",
+        "value": "0 18px 45px #28145b16",
+        "purpose": "Separates the open compact menu from page content."
+      },
+      {
+        "name": "orbit-ring",
+        "value": "0 22px 24px #10092639",
+        "purpose": "Adds depth under rings in the discovery illustration."
+      },
+      {
+        "name": "orbit-marker",
+        "value": "0 14px 28px #10092669",
+        "purpose": "Lifts circular markers in the discovery illustration."
+      }
+    ],
+    "motion": [
+      {
+        "name": "hero-tracking",
+        "value": "450ms cubic-bezier(.16, 1, .3, 1)",
+        "purpose": "Eases a fine mouse pointer offset on the hero artwork."
+      },
+      {
+        "name": "illustration-step",
+        "value": "500ms cubic-bezier(.16, 1, .3, 1)",
+        "purpose": "Repositions the orbit and markers across the three discovery states."
+      },
+      {
+        "name": "button-hover",
+        "value": "200ms ease",
+        "purpose": "Changes the primary fill and lift on hover."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "document-stack",
+        "value": "900px"
+      },
+      {
+        "name": "compact-navigation",
+        "value": "830px"
+      },
+      {
+        "name": "homepage-stack",
+        "value": "640px"
+      },
+      {
+        "name": "single-column-footer",
+        "value": "370px"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Primary Action",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "Filled link for the principal download action.",
+      "html": "<a class=\"ds-primary\" href=\"#download\">Explore downloads <svg viewBox=\"0 0 24 24\" aria-hidden=\"true\" width=\"20\" height=\"20\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.65\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M4 12h16m-7-7 7 7-7 7\"/></svg></a>",
+      "css": ".ds-primary { box-sizing: border-box; display: inline-flex; gap: .5rem; align-items: center; justify-content: center; min-height: 48px; padding: .65rem 1.25rem; border-radius: 9999px; color: #fff; background: #4730ac; font: 600 .95rem system-ui, -apple-system, sans-serif; text-decoration: none; transition: transform .2s ease, background .2s ease; } .ds-primary:is(:hover, :active) { background: #342079; transform: translateY(-2px); } .ds-primary:focus-visible { outline: 3px solid #6c46d0; outline-offset: 4px; } @media (prefers-reduced-motion: reduce) { .ds-primary { transition: none; } }"
+    },
+    {
+      "name": "Text Action",
+      "kind": "button",
+      "refersTo": "text-action",
+      "description": "Secondary action with an inline direction icon.",
+      "html": "<a class=\"ds-text-action\" href=\"#about\">About NearBuddy <svg viewBox=\"0 0 24 24\" aria-hidden=\"true\" width=\"20\" height=\"20\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.65\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M4 12h16m-7-7 7 7-7 7\"/></svg></a>",
+      "css": ".ds-text-action { display: inline-flex; align-items: center; gap: .45rem; min-height: 44px; color: #4c359e; font: 650 .95rem system-ui, -apple-system, sans-serif; text-decoration: none; text-underline-offset: .23em; } .ds-text-action:is(:hover, :active) { text-decoration: underline; } .ds-text-action:focus-visible { outline: 3px solid #6c46d0; outline-offset: 4px; }"
+    },
+    {
+      "name": "Primary Navigation",
+      "kind": "nav",
+      "refersTo": "site-navigation",
+      "description": "Light header links with a visible current-page underline.",
+      "html": "<nav class=\"ds-nav\" aria-label=\"Primary\"><a href=\"#home\" aria-current=\"page\">Home</a><a href=\"#about\">About</a><a href=\"#safety\">Safety</a><a href=\"#help\">Help &amp; FAQ</a></nav>",
+      "css": ".ds-nav { display: flex; flex-wrap: wrap; align-items: center; gap: clamp(.5rem, 1.75vw, 1.6rem); min-height: 72px; padding-inline: 14px; border-bottom: 1px solid #e0dbef; background: #fbfafff3; backdrop-filter: saturate(160%) blur(18px); } .ds-nav a { display: inline-flex; align-items: center; min-height: 44px; font: 600 .9rem system-ui, -apple-system, sans-serif; color: #514863; text-decoration: none; white-space: nowrap; } .ds-nav a:is(:hover, :active, [aria-current]) { color: #4c359e; } .ds-nav a[aria-current] { text-decoration: underline; text-underline-offset: .38em; } .ds-nav a:focus-visible { outline: 3px solid #6c46d0; outline-offset: 4px; }"
+    },
+    {
+      "name": "Policy Navigation",
+      "kind": "nav",
+      "refersTo": "document-navigation",
+      "description": "Bordered policy links with a tinted active row.",
+      "html": "<nav class=\"ds-doc-nav\" aria-label=\"Policies\"><p>Legal &amp; Support</p><a href=\"#privacy\" aria-current=\"page\">Privacy</a><a href=\"#data\">Data</a><a href=\"#terms\">Terms</a></nav>",
+      "css": ".ds-doc-nav { background: #fff; border: 1px solid #e0dbef; border-radius: 1rem; padding: 18px; } .ds-doc-nav p { color: #4c359e; font: 800 1rem \"Bricolage Grotesque\", system-ui, sans-serif; margin: 0 0 .8rem; } .ds-doc-nav a { box-sizing: border-box; display: flex; align-items: center; min-height: 44px; padding: .5rem .7rem; border-radius: .5rem; color: #514863; font: 600 .92rem system-ui, -apple-system, sans-serif; text-decoration: none; } .ds-doc-nav a:is(:hover, :active) { background: rgba(113,80,143,.08); color: #4c359e; } .ds-doc-nav a[aria-current] { background: rgba(200,162,232,.28); color: #372773; } .ds-doc-nav a:focus-visible { outline: 3px solid #6c46d0; outline-offset: 4px; }"
+    },
+    {
+      "name": "Document Callout",
+      "kind": "card",
+      "refersTo": "document-callout",
+      "description": "Ice-violet callout with an underlined reading link.",
+      "html": "<blockquote class=\"ds-callout\"><strong>Your privacy on NearBuddy</strong><p>See the <a href=\"#privacy\">full Privacy Policy</a>.</p></blockquote>",
+      "css": ".ds-callout { margin: 0; padding: 24px 28px; border: 1px solid #e0dbef; border-radius: 1rem; color: #1e1733; background: #efecfc; font: 17px/1.65 system-ui, -apple-system, sans-serif; } .ds-callout p { margin: 0; } .ds-callout a { color: #4c359e; font-weight: 600; text-decoration: underline; text-underline-offset: .15em; } .ds-callout a:focus-visible { outline: 3px solid #6c46d0; outline-offset: 4px; }"
+    },
+    {
+      "name": "Discovery Illustration",
+      "kind": "custom",
+      "refersTo": "illustration-control",
+      "description": "Orbit illustration with a pressed Discover state and caption.",
+      "html": "<figure class=\"ds-journey-figure\" data-step=\"0\">\n      <div class=\"ds-proximity\" aria-hidden=\"true\">\n        <span class=\"ds-proximity-ring ds-ring-outer\"></span>\n        <span class=\"ds-proximity-ring ds-ring-middle\"></span>\n        <span class=\"ds-proximity-ring ds-ring-inner\"></span>\n        <span class=\"ds-proximity-point ds-point-a\"><svg viewBox=\"0 0 24 24\"><circle cx=\"12\" cy=\"8\" r=\"3\"/><path d=\"M5 20a7 7 0 0 1 14 0\"/></svg></span>\n        <span class=\"ds-proximity-point ds-point-b\"><svg viewBox=\"0 0 24 24\"><circle cx=\"12\" cy=\"8\" r=\"3\"/><path d=\"M5 20a7 7 0 0 1 14 0\"/></svg></span>\n        <span class=\"ds-proximity-center\">\n          <svg class=\"ds-proximity-target\" viewBox=\"0 0 24 24\"><circle cx=\"12\" cy=\"12\" r=\"7\"/><circle cx=\"12\" cy=\"12\" r=\"2\"/><path d=\"M12 2v3m0 14v3M2 12h3m14 0h3\"/></svg>\n          <svg class=\"ds-proximity-heart\" viewBox=\"0 0 24 24\"><path d=\"M12 21c-5-3-9-7-9-12a4.5 4.5 0 0 1 9-1 4.5 4.5 0 0 1 9 1c0 5-4 9-9 12Z\"/></svg>\n          <svg class=\"ds-proximity-chat\" viewBox=\"0 0 24 24\"><path d=\"M4 4h16v13H9l-5 4V4Zm4 5h8m-8 4h5\"/></svg>\n        </span>\n      </div>\n      <div class=\"ds-journey-controls\" role=\"group\" aria-label=\"Explore the illustration\">\n        <button type=\"button\" aria-pressed=\"true\">Discover</button>\n        <button type=\"button\" aria-pressed=\"false\">Match</button>\n        <button type=\"button\" aria-pressed=\"false\">Chat</button>\n      </div>\n      <figcaption aria-live=\"polite\">Illustration · Nearby discovery</figcaption>\n    </figure>",
+      "css": ".ds-journey-figure {\n  display: grid;\n  grid-template-rows: 1fr auto auto;\n  min-width: 0;\n  margin: 0;\n  isolation: isolate;\n  overflow: hidden;\n  border-radius: clamp(20px, 2.9vw, 40px);\n  background: radial-gradient(ellipse at 48% 36%, #5b46a0, #292052 59%, #1d153b);\n  color: #f3ecff;\n}\n.ds-proximity {\n  position: relative;\n  display: grid;\n  place-items: center;\n  aspect-ratio: 1.24;\n  perspective: 750px;\n}\n.ds-proximity-ring {\n  position: absolute;\n  inset: 50% auto auto 50%;\n  width: var(--orbit);\n  aspect-ratio: 1;\n  border-radius: 50%;\n  border: 1px solid #c6b4ff70;\n  background: #cec0ff09;\n  box-shadow: 0 22px 24px #10092639;\n  transform: translate(-50%, -50%) rotateX(48deg) rotateZ(-20deg);\n  transition: transform 500ms cubic-bezier(.16, 1, .3, 1);\n}\n.ds-ring-outer { --orbit: 78%; }\n.ds-ring-middle { --orbit: 59%; }\n.ds-ring-inner { --orbit: 39%; }\n.ds-proximity-center, .ds-proximity-point {\n  display: grid;\n  place-items: center;\n  aspect-ratio: 1;\n  border-radius: 50%;\n  box-shadow: 0 14px 28px #10092669;\n}\n.ds-proximity-center {\n  position: relative;\n  width: clamp(48px, 13%, 76px);\n  background: radial-gradient(circle at 32% 24%, #f6ebff, #c2b2f8 58%, #9481d9);\n  color: #221947;\n}\n.ds-proximity-center svg { grid-area: 1 / 1; width: 50% !important; height: auto !important; }\n.ds-proximity-heart, .ds-proximity-chat, [data-step=\"1\"] .ds-proximity-target, [data-step=\"2\"] .ds-proximity-target { visibility: hidden; }\n[data-step=\"1\"] .ds-proximity-heart, [data-step=\"2\"] .ds-proximity-chat { visibility: visible; }\n.ds-proximity-point {\n  position: absolute;\n  z-index: 1;\n  inset: 0 auto auto 0;\n  width: clamp(38px, 10%, 58px);\n  color: #342652;\n  transition: inset 500ms cubic-bezier(.16, 1, .3, 1);\n}\n.ds-point-a { inset: 29% auto auto 24%; background: linear-gradient(135deg, #ffefd7, #d7a778); }\n.ds-point-b { inset: 63% auto auto 68%; background: linear-gradient(135deg, #f4edff, #a895f5); }\n[data-step=\"1\"] .ds-point-a { inset: 36% auto auto 30%; }\n[data-step=\"1\"] .ds-point-b { inset: 54% auto auto 61%; }\n[data-step=\"2\"] .ds-point-a { inset: 44% auto auto 23%; }\n[data-step=\"2\"] .ds-point-b { inset: 44% auto auto 67%; }\n[data-step=\"2\"] .ds-proximity-ring { transform: translate(-50%, -50%) rotateX(61deg); }\n.ds-journey-controls:not([hidden]) {\n  display: flex;\n  justify-content: center;\n  flex-wrap: wrap;\n  gap: .5rem;\n  padding: 0 1rem .85rem;\n}\n.ds-journey-controls button {\n  min-height: 44px;\n  padding: .35rem clamp(.7rem, 2vw, 1.35rem);\n  border: 1px solid #d4c4ff8c;\n  border-radius: 999px;\n  color: #f7f0ff;\n  background: transparent;\n  font: 650 .88rem system-ui, -apple-system, sans-serif;\n  cursor: pointer;\n}\n.ds-journey-controls button[aria-pressed=\"true\"], .ds-journey-controls button:is(:hover, :active) {\n  color: #221947;\n  background: #eee4ff;\n}\n.ds-journey-controls button:focus-visible { outline: 3px solid #f6d08a; outline-offset: 4px; }\n.ds-journey-figure figcaption {\n  padding: .75rem clamp(1rem, 3vw, 1.8rem);\n  border-block-start: 1px solid #ece0ff40;\n  color: #f0e7ff;\n  font-size: .82rem;\n}\n\n.ds-journey-figure { font-family: system-ui, -apple-system, sans-serif; } .ds-proximity svg { width: 1.25rem; height: 1.25rem; fill: none; stroke: currentColor; stroke-width: 1.65; stroke-linecap: round; stroke-linejoin: round; } @media (prefers-reduced-motion: reduce) { .ds-proximity-ring, .ds-proximity-point { transition: none; } }"
+    }
+  ],
+  "narrative": {
+    "northStar": "Crossing Orbits",
+    "overview": "A violet glass heart and a champagne-metal orbit give the homepage a single, tangible image of two people crossing paths. The flat frost canvas gives that image room, and broad, closely set display type carries the same sense of scale into the text.\n\nThe public navigation, policy pages, and help pages share the palette and typography. White reading surfaces, visible links, and fine dividers make those pages easy to scan. The dark discovery illustration groups its three states as one coherent scene.",
+    "keyCharacteristics": [
+      "Aubergine type on light violet fields, with iris actions.",
+      "Rounded studio imagery and fine, flat dividers.",
+      "Quiet, bordered reading surfaces for policy and support content."
+    ],
+    "rules": [],
+    "dos": [
+      "Do use iris for the principal action and underline links within reading content.",
+      "Do use a 44px minimum height for primary navigation links and the discovery controls.",
+      "Do carry the selected discovery state through the control, illustration, and caption."
+    ],
+    "donts": [
+      "Don't use card shadows on white policy and FAQ surfaces.",
+      "Don't move the sculpture when reduced motion is requested."
+    ]
+  }
+}
