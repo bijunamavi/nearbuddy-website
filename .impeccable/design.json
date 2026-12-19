@@ -356,7 +356,13 @@
       "Rounded studio imagery and fine, flat dividers.",
       "Quiet, bordered reading surfaces for policy and support content."
     ],
-    "rules": [],
+    "rules": [
+      {
+        "name": "The Reading Surface Rule",
+        "body": "Use paper and a single lavender outline for document panels. Give callouts an ice-violet fill.",
+        "section": "elevation"
+      }
+    ],
     "dos": [
       "Do use iris for the principal action and underline links within reading content.",
       "Do use a 44px minimum height for primary navigation links and the discovery controls.",

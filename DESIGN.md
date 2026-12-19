@@ -146,7 +146,9 @@ Documents pair a 260px sticky sidebar with an article capped at 760px. At 900px 
 
 ## Elevation & Depth
 
-Depth comes from the photographed-style sculpture, the orbit diagram, and the shift from frost to ice and midnight. Primary actions, document surfaces, and FAQ cards rely on color and outlines. The open compact menu uses a soft lavender shadow (`0 18px 45px #28145b16`). Inside the diagram the orbit surfaces use `0 22px 24px #10092639` and the circular markers use `0 14px 28px #10092669`.
+Depth comes from the photographed-style sculpture, the orbit diagram, and the shift from frost to ice and midnight. Primary actions, document surfaces, and FAQ cards rely on color and outlines. The open compact menu uses a soft lavender shadow (`0 18px 45px #28145b16`). Inside the diagram, the orbit surfaces use `0 22px 24px #10092639` and the circular markers use `0 14px 28px #10092669`.
+
+**The Reading Surface Rule.** Use paper and a single lavender outline for document panels. Give callouts an ice-violet fill.
 
 The sculpture responds to a fine mouse pointer with an offset up to 8px per axis. The orbit geometry changes when a reader presses a step control. Reduced-motion preferences remove the image offset and suppress transition durations.
 
@@ -170,7 +172,7 @@ The sidebar uses a white field, lavender outline, and shallow-radius link rows. 
 
 ### Discovery illustration
 
-A dark radial stage holds three tilted rings and circular markers. Discover, Match, and Chat are individually labelled pill buttons with `aria-pressed` state and an updated caption. The selected button uses pale lilac and midnight ink. Focus is champagne gold. The static image and step text remain available with scripting off.
+A dark radial stage holds three tilted rings and circular markers. Discover, Match, and Chat are individually labelled pill buttons with `aria-pressed` state and an updated caption. The selected button uses pale lilac and midnight ink. Focus is champagne gold. The initial illustration and step text remain available with scripting off.
 
 ### Hero sculpture
 
